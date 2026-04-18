@@ -1,0 +1,287 @@
+{
+    "704856608722649158": {
+        "name": "aztharorth",
+        "level": 2,
+        "xp": 150,
+        "xp_required": 200,
+        "stats": {
+            "Destreza": 10,
+            "Fuerza": 18,
+            "Inteligencia": 25
+        },
+        "skills": [
+            "big bang attack bola de energía que beneficia al usuario con x3 en el dado y +1500 de bonificador",
+            "Acrobacias",
+            "Atletismo",
+            "Engaño",
+            "Perspicacia",
+            "Intimidación",
+            "Investigación",
+            "Medicina",
+            "Percepción",
+            "Interpretación",
+            "Juego de manos",
+            "Sigilo",
+            "Supervivencia"
+        ],
+        "items": [],
+        "fame": 0,
+        "quests": [],
+        "appearance": "Sin descripción",
+        "image_url": "https://cdn.discordapp.com/attachments/1443809412954460287/1492933467267268749/f55eb294-604b-4b50-9c5a-272a94870911.jpg?ex=69dd2223&is=69dbd0a3&hm=db3b1b9d9f105577f23bd51f9697fd401e3f2522411f70e602c5fa5d135cc975&",
+        "pet": {
+            "name": "cuervo",
+            "image_url": "https://cdn.discordapp.com/attachments/1443809412954460287/1492934170215973106/eb21b78ca42da83699df72f2b0c2e17f.jpg?ex=69dd22cb&is=69dbd14b&hm=96f495385496748976eb3b7bd224cd1ed231e27f2f80465edec4abdd2740234e&",
+            "skills": [
+                "vista de odin permite +6 en vista y perspicacia"
+            ]
+        },
+        "dice_base": "5d500+2d100+3d300",
+        "dice_bonus": 30000,
+        "fichas": {
+            "aztharoth": {
+                "name": "juanito",
+                "level": 5,
+                "xp": 400,
+                "xp_required": 500,
+                "stats": {
+                    "Fuerza": 18,
+                    "Inteligencia": 18,
+                    "Constitucion": 21,
+                    "Carisma": 12,
+                    "Sabiduria": 18
+                },
+                "skills": {
+                    "engaño": 10,
+                    "Medicina": 8,
+                    "Sigilo": 7
+                },
+                "items": [
+                    {
+                        "name": "armadura del fin",
+                        "qty": 2,
+                        "weight_per": 4.4
+                    },
+                    {
+                        "name": "Espada Larga",
+                        "qty": 1,
+                        "weight_per": 3
+                    },
+                    {
+                        "name": "espada de los caidos",
+                        "qty": 1,
+                        "weight_per": 5
+                    }
+                ],
+                "fame": 0,
+                "quests": [
+                    "nivel de búsqueda alto"
+                ],
+                "appearance": "Alto, con armadura negra y cicatriz en el rostro",
+                "image_url": "https://cdn.discordapp.com/attachments/1443809412954460287/1492947351390650619/f55eb294-604b-4b50-9c5a-272a94870911.jpg?ex=69dd2f12&is=69dbdd92&hm=84aa8f77b3fdea8273f5ac438a2dc41e69afc7826003d14d1bf0415e78118dba&",
+                "dice_base": "20200",
+                "dice_bonus": 0,
+                "pet": {
+                    "name": "cuervo del infierno",
+                    "image_url": "https://cdn.discordapp.com/attachments/1443809412954460287/1492947767901819060/eb21b78ca42da83699df72f2b0c2e17f.jpg?ex=69dd2f75&is=69dbddf5&hm=7a821426a33d2dd770aac417135f11dbe2f6c749e0261168982bbada02bcfc5e&",
+                    "skills": [
+                        "ojos de odin +6 en búsqueda y perspicacia"
+                    ]
+                },
+                "poderes": [
+                    "big bang attack permite al usuario x3 en dados +1200",
+                    "genkidama permite al usuario x8 en ambos dados y 7000 en bonificador",
+                    "bomba galacticq",
+                    "bomba atomica"
+                ],
+                "clan": "uchiha",
+                "clan_image": null,
+                "pensamientos": [
+                    "\"la purificación solo es el comienzo\""
+                ],
+                "rct": "SS",
+                "health": {
+                    "rct_rank": "SS",
+                    "current": 70
+                },
+                "dice_expression": "5d200+6d300+5d1000"
+            },
+            "mago de oz": {
+                "name": "mago de oz",
+                "level": 1,
+                "xp": 0,
+                "xp_required": 100,
+                "stats": {},
+                "skills": {},
+                "items": [],
+                "fame": 0,
+                "quests": [],
+                "appearance": "Sin descripción",
+                "image_url": null,
+                "dice_base": "1d20",
+                "dice_bonus": 0,
+                "pet": {
+                    "name": "Sin mascota",
+                    "image_url": null,
+                    "skills": []
+                }
+            },
+            "gato": {
+                "name": "gato",
+                "level": 1,
+                "xp": 0,
+                "xp_required": 100,
+                "stats": {},
+                "skills": {},
+                "items": [],
+                "fame": 0,
+                "quests": [],
+                "appearance": "Sin descripción",
+                "image_url": null,
+                "dice_expression": "1d20",
+                "dice_bonus": 0,
+                "dice_extra_bonus": {},
+                "pet": {
+                    "name": "Sin mascota",
+                    "image_url": null,
+                    "skills": []
+                },
+                "clan": "Sin clan",
+                "clan_image": null,
+                "poderes": [],
+                "pensamientos": [],
+                "health": {
+                    "current": 100,
+                    "max": 100,
+                    "rct_rank": null
+                }
+            }
+        },
+        "active": "aztharoth"
+    },
+    "982401248533831730": {
+        "active": "sunnast",
+        "fichas": {
+            "sunnast": {
+                "name": "sunnast",
+                "level": 1,
+                "xp": 0,
+                "xp_required": 100,
+                "stats": {},
+                "skills": {},
+                "items": [
+                    {
+                        "name": "espada de Gabriel",
+                        "qty": 1,
+                        "weight_per": 3
+                    }
+                ],
+                "fame": 30,
+                "quests": [],
+                "appearance": "alto, armadura blanca,alas blancas",
+                "image_url": "https://cdn.discordapp.com/attachments/1443809412954460287/1493440285076750498/file_00000000679071fba0a7770412d21f07.png?ex=69defa26&is=69dda8a6&hm=bf2c5f81107d355fc1938ed7817e33adfc202bccef2c0c5e4ce605cf7bbbdab3&",
+                "dice_base": "1d20",
+                "dice_bonus": 0,
+                "pet": {
+                    "name": "Sin mascota",
+                    "image_url": null,
+                    "skills": []
+                },
+                "clan": "Gojo",
+                "clan_image": null,
+                "poderes": [
+                    "electromagnetismo",
+                    "agujero negro",
+                    "rayo antimateria",
+                    "manipular la luz"
+                ],
+                "pensamientos": [
+                    "En un día terrible, en una noche dolorosa,\ncon corazones fuertes y ojos llenos de luz,\ncuando todo parece perdido en la guerra de la luz,\nmiren a las estrellas…\nporque la esperanza arde brillante"
+                ],
+                "rct": "SS",
+                "dice_expression": "5d58+3d28+2d20+1600",
+                "health": {
+                    "current": 100,
+                    "max": 100,
+                    "rct_rank": "SS"
+                }
+            }
+        }
+    },
+    "1192215550449963089": {
+        "active": "Ryoma",
+        "fichas": {
+            "Ryoma": {
+                "name": "Ryoma",
+                "level": 1,
+                "xp": 0,
+                "xp_required": 100,
+                "stats": {
+                    "Medicina": 15,
+                    "Fuerza": 10,
+                    "Velocidad": 500
+                },
+                "skills": {},
+                "items": [],
+                "fame": 0,
+                "quests": [],
+                "appearance": "Sin descripción",
+                "image_url": "https://cdn.discordapp.com/attachments/1443809412954460287/1493440029412950207/ryoma_recepcion_2.0_RVN.webp?ex=69def9e9&is=69dda869&hm=7c477bef06b2c4de5a059142ad63c4150b26f7382e5a27b12409617119af31a5&",
+                "dice_base": "1d20",
+                "dice_bonus": 0,
+                "pet": {
+                    "name": "Sin mascota",
+                    "image_url": null,
+                    "skills": []
+                },
+                "clan": "Gojo Bendecido Divino",
+                "clan_image": null,
+                "poderes": [],
+                "pensamientos": [
+                    "Debo Curar A todos los que esten frente mio y rendir respetos a los que se quedaron a mis espaldas"
+                ],
+                "rct": "S",
+                "health": {
+                    "current": 100,
+                    "max": 100,
+                    "rct_rank": "S"
+                }
+            }
+        }
+    },
+    "537407370045947945": {
+        "active": "Hokori Noizu",
+        "fichas": {
+            "Hokori Noizu": {
+                "name": "Hokori Noizu",
+                "level": 1,
+                "xp": 0,
+                "xp_required": 100,
+                "stats": {},
+                "skills": {},
+                "items": [],
+                "fame": 0,
+                "quests": [],
+                "appearance": "Sin descripción",
+                "image_url": "https://cdn.discordapp.com/attachments/1443809412954460287/1494123461604413601/935862fb43ded502e0b7b6bcd3358d96.jpg?ex=69e17668&is=69e024e8&hm=473155eba0987b39b62c04ea2f23a2dd2ba4b180f902c7233a73684fe5661f6b&",
+                "dice_base": "1d20",
+                "dice_bonus": 0,
+                "dice_extra_bonus": {},
+                "pet": {
+                    "name": "Pochita",
+                    "image_url": null,
+                    "skills": []
+                },
+                "clan": "Gojo",
+                "clan_image": null,
+                "poderes": [],
+                "pensamientos": [],
+                "health": {
+                    "current": 100,
+                    "max": 100,
+                    "rct_rank": null
+                }
+            }
+        }
+    }
+}
